@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "The additive Hall–Ho conjecture and deterministic limits for polynomial zeros: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/polynomial-zero-evolution"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "polynomial zeros"
+  - "heat flow"
+  - "repeated differentiation"
+  - "harmonic measure"
+  - "logarithmic potential"
+  - "Hamilton–Jacobi equation"
