@@ -1,6 +1,6 @@
 # The additive Hall–Ho conjecture and deterministic limits for polynomial zeros
 
-Paper: *The additive Hall–Ho conjecture and deterministic limits for polynomial zeros* (link to be added).
+Paper: *The additive Hall–Ho conjecture and deterministic limits for polynomial zeros* ([doi:10.5281/zenodo.24700018](https://doi.org/10.5281/zenodo.24700018)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

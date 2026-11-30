@@ -17,3 +17,14 @@ keywords:
   - "harmonic measure"
   - "logarithmic potential"
   - "Hamilton–Jacobi equation"
+preferred-citation:
+  type: unpublished
+  title: "The additive Hall–Ho conjecture and deterministic limits for polynomial zeros"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700018"
+  url: "https://doi.org/10.5281/zenodo.24700018"
+  year: 2026
